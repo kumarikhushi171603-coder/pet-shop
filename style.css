@@ -1,0 +1,135 @@
+                                                        /*----hero section----*/
+                                                        
+                                                        body {
+                                                            margin: 0;
+                                                            background-image: url(https://st2.depositphotos.com/1106005/7970/i/450/depositphotos_79704128-stock-illustration-blue-dog-paw-prints-tile.jpg);
+                                                            background-position: center;
+                                                            background-repeat: no-repeat;
+                                                            height: 100%;
+                                                            width: 100%;
+                                                            background-size: cover;
+                                                            color: gray;
+                                                        }
+                                                        
+                                                        a {
+                                                            color: black !important;
+                                                            font-style: italic;
+                                                        }
+                                                        
+                                                        h1 {
+                                                            color: aliceblue;
+                                                            font-size: 50px;
+                                                            margin-top: 110px;
+                                                            font-weight: bold;
+                                                        }
+                                                        
+                                                        .cta-btn {
+                                                            background-color: rgb(253, 168, 9);
+                                                            padding: 15px 40px 15px 40px;
+                                                            color: aliceblue;
+                                                            border: none;
+                                                            border-radius: 40px;
+                                                            margin-top: 30px;
+                                                            transition: 0.5s;
+                                                        }
+                                                        
+                                                        .cat-btn :hover {
+                                                            background: rgb (255, 169, 0)
+                                                        }
+                                                        
+                                                        .category-section {
+                                                            display: flex;
+                                                            align-items: center;
+                                                        }
+                                                        
+                                                        .category-box {
+                                                            background: whitesmoke;
+                                                            width: 200px;
+                                                            height: 200px;
+                                                            margin-left: 40px;
+                                                            align-items: center;
+                                                            border-radius: 10px;
+                                                            display: flex;
+                                                            justify-content: center;
+                                                        }
+                                                        
+                                                        .category-box p {
+                                                            position: relative;
+                                                            top: -60px;
+                                                        }
+                                                        
+                                                        .main-animal img {
+                                                            position: relative;
+                                                            bottom: -210px;
+                                                        }
+                                                        
+                                                        .cart-btn {
+                                                            background: rgb(243, 169, 31);
+                                                            padding: 10px 40px 40px;
+                                                            color: aliceblue;
+                                                            border: none;
+                                                            border-radius: 40px;
+                                                            transition: 0.5s;
+                                                        }
+                                                        
+                                                        .cart-btn :hover {
+                                                            background-color: rgb(255, 196, 0);
+                                                        }
+                                                        
+                                                        .btn {
+                                                            display: inline-block;
+                                                            padding: 12px 24px;
+                                                            background-color: #ff6b35;
+                                                            color: white;
+                                                            text-decoration: none;
+                                                            border-radius: 8px;
+                                                            transition: background-color 0.3s ease;
+                                                        }
+                                                        
+                                                        .btn:hover {
+                                                            background-color: #e55b2b;
+                                                        }
+                                                        /* About container */
+                                                        
+                                                        .about-container {
+                                                            display: flex;
+                                                            justify-content: center;
+                                                            gap: 40px;
+                                                            flex-wrap: wrap;
+                                                            /* Makes it responsive */
+                                                        }
+                                                        /* Left side - Image */
+                                                        
+                                                        .about-img img {
+                                                            width: 100%;
+                                                            max-width: 100%;
+                                                            border-radius: 10px;
+                                                            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+                                                            align-items: center;
+                                                            justify-content: center;
+                                                        }
+                                                        /* Right side - Content */
+                                                        
+                                                        .about-content {
+                                                            flex: 1;
+                                                            min-width: auto;
+                                                            align-items: center;
+                                                            justify-content: center;
+                                                        }
+                                                        
+                                                        .about-content h2 {
+                                                            font-size: 3rem;
+                                                            color: #000306;
+                                                            margin-bottom: 15px;
+                                                        }
+                                                        
+                                                        .about-content strong {
+                                                            color: #ff6b6b;
+                                                        }
+                                                        
+                                                        .about-content p {
+                                                            margin-bottom: 20px;
+                                                            line-height: 1.5;
+                                                            color: #555;
+                                                            font-size: 2rem;
+                                                        }
